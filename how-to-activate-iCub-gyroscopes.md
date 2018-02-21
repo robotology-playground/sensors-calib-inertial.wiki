@@ -13,7 +13,7 @@ Most of the gyroscopes are embedded in EMS boards, except for the ones embedded 
 
 We describe below the main EMS, 2FOC, MC4 and Mainboard logic connections:
 
-![Main EMS boards connections for the arms](images/armsEMS.svg?sanitize=true)
+![Main EMS boards connections for the arms](./images/armsEMS.png)
 
 #### Gyroscopes on the MTB boards
 

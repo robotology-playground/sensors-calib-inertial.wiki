@@ -34,4 +34,4 @@ Refer to the tutorial https://www.artefact.tk/software/matlab/m2html/tutorial.ph
 
 ### Result
 
-![index.html](./framework-documentation/function-call-tree/html/index.html)
+[index.html](https://robotology-playground.github.io/sensors-calib-inertial/doc/function-call-tree/html/index.html)

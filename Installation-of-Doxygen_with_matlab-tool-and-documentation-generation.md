@@ -49,7 +49,7 @@ Additional settings for generating the function caller and calling trees (refer 
 For generating the documentation for this repo, considering the path of the source code, and assuming that the generated documents will be generated in `<sensors-calib-inertial_ROOT>/doc`, the `INPUT` and `OUTPUT_DIRECTORY` settings in the `Doxyfile` should be:
 
 | Tag | Value |
-| --- | --- | --- |
+| --- | --- |
 | INPUT | `<sensors-calib-inertial_ROOT>/src` |
 | OUTPUT_DIRECTORY | `<sensors-calib-inertial_ROOT>/doc/class-information` |
 
@@ -61,7 +61,7 @@ For generating the documentation for this repo, considering the path of the sour
 
 ### Result
 
-![index.html](./framework-documentation/class-information/html/index.html)
+[index.html](https://robotology-playground.github.io/sensors-calib-inertial/doc/class-information/html/index.html)
 
 
 
